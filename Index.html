@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fertilizer & Pesticide Calculator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🌾 Fertilizer & Pesticide Calculator</h1>
+
+    <!-- Crop Selection -->
+    <label>Select Crop</label>
+    <select id="crop">
+      <option value="">-- Select Crop --</option>
+      <option value="wheat">Wheat</option>
+      <option value="rice">Rice</option>
+      <option value="maize">Maize</option>
+      <option value="cotton">Cotton</option>
+      <option value="sugarcane">Sugarcane</option>
+      <option value="groundnut">Groundnut</option>
+      <option value="Potato">Potato</option>
+      <option value="tomato">Tomato</option>
+      <option value="onion">Onion</option>
+      <option value="Bajra">Bajra</option>
+      <option value="Gourds">Gourds</option>
+      <option value="Pumpkin">Pumpkin</option>
+    </select>
+
+    <!-- Area Input -->
+    <label>Land Area (in Acre)</label>
+    <input type="number" id="area" placeholder="Enter area">
+
+    <!-- Calculate Button -->
+    <button onclick="calculate()">Calculate</button>
+
+    <!-- Result -->
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
